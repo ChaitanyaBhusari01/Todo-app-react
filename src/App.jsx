@@ -2,6 +2,8 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
+import TodoDisplay from './components/TodoDisplay'
+import TodoForm from './components/TodoForm'
 
 function App() {
   const[todos,setTodos] = useState([]);
@@ -32,11 +34,11 @@ function App() {
         <h2>Manage your tasks Efficiently</h2>
       </header>
       <main>
-        <TodoForm onadd = {addTodo}></TodoForm>
+        <TodoForm onAdd = {addTodo}></TodoForm>
         <TodoDisplay
           todos = {todos}
-          onupdate = {updateTodo}
-          onremove = {removeTodo}
+          onUpdate = {updateTodo}
+          onRemove = {removeTodo}
         />
       </main>
     </div>

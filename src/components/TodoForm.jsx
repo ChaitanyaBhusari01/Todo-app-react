@@ -1,4 +1,6 @@
-export default function QueueFrom({onAdd}){
+import react from "react";
+import { useState } from "react";
+export default function TodoForm({onAdd}){
     const[name , setName] = useState("");
 
     const handleSubmit=(e)=>{
@@ -10,7 +12,7 @@ export default function QueueFrom({onAdd}){
     }
     return(
         <div>
-            <form className = "todo-Form" onSubmit = {handleSubmit}>
+            <form onSubmit = {handleSubmit}>
                 <h2>Add to the todo list</h2> 
                 <div className="form-3group">
                     <input
@@ -20,7 +22,8 @@ export default function QueueFrom({onAdd}){
                     />
 
                 </div> 
-
+                <button type = "submit">Add Customer</button>
+                
             </form>
         </div>
     )
