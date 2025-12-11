@@ -27,7 +27,18 @@ function App() {
   };
   return(
     <div>
-      
+      <header>
+        <h1>Todo App</h1>
+        <h2>Manage your tasks Efficiently</h2>
+      </header>
+      <main>
+        <TodoForm onadd = {addTodo}></TodoForm>
+        <TodoDisplay
+          todos = {todos}
+          onupdate = {updateTodo}
+          onremove = {removeTodo}
+        />
+      </main>
     </div>
   )
 }
